@@ -54,7 +54,6 @@ This directory contains active planning documents and implementation roadmaps.
 - `gui-v2/` — GUI v2 Svelte SPA implementation plans
 - `tui-redesign/architecture.md`
 - `tui-redesign/component-spec.md`
-- `tui-redesign/adrs/`
 
 ## Legacy Note
 
